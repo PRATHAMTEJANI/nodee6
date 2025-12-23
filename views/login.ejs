@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="min-h-screen bg-[#223344] flex items-center justify-center">
+
+  <div class="bg-[#24384b] rounded-2xl p-10 w-[380px]
+              shadow-[inset_6px_6px_12px_#1b2a38,inset_-6px_-6px_12px_#2d4a63]">
+
+    <h1 class="text-white text-2xl font-semibold text-center mb-8">
+      Sign In
+    </h1>
+
+    <form method="post" action="/login">
+
+      <!-- EMAIL -->
+      <div class="mb-5">
+        <div class="flex items-center gap-3 px-5 py-3 rounded-full bg-[#223344]
+                    shadow-[inset_4px_4px_8px_#1b2a38,inset_-4px_-4px_8px_#2d4a63]">
+          <span class="text-cyan-400">📧</span>
+          <input
+            type="email"
+            name="email"
+            placeholder="email address"
+            class="bg-transparent outline-none text-sm text-white placeholder-zinc-400 w-full"
+          >
+        </div>
+      </div>
+
+      <!-- PASSWORD -->
+      <div class="mb-8">
+        <div class="flex items-center gap-3 px-5 py-3 rounded-full bg-[#223344]
+                    shadow-[inset_4px_4px_8px_#1b2a38,inset_-4px_-4px_8px_#2d4a63]">
+          <span class="text-cyan-400">🔒</span>
+          <input
+            type="password"
+            name="password"
+            placeholder="password"
+            class="bg-transparent outline-none text-sm text-white placeholder-zinc-400 w-full"
+          >
+        </div>
+      </div>
+
+      <!-- BUTTON -->
+      <button
+        type="submit"
+        class="w-full py-3 rounded-full font-semibold text-[#0f2f2a]
+               bg-gradient-to-r from-cyan-400 to-emerald-400
+               shadow-[0_0_25px_rgba(45,212,191,0.8)]
+               hover:scale-[1.02] transition"
+      >
+        Login
+      </button>
+
+    </form>
+
+    <p class="text-center text-sm text-zinc-400 mt-6">
+      Not registered?
+      <a href="/signup" class="text-cyan-400 hover:underline">
+        Create an account
+      </a>
+    </p>
+
+  </div>
+
+</body>
+</html>
